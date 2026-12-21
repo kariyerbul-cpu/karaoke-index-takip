@@ -1,8 +1,85 @@
 {
   "site": "https://karaokemuzik.blogspot.com/",
-  "updatedAt": "2026-12-20T13:21:33Z",
+  "updatedAt": "2026-12-21T16:53:03Z",
   "checkedCount": 80,
   "items": {
+    "/2026/12/krac-kerkuk-zindan-karaoke.html": {
+      "status": "no",
+      "verdict": "NEUTRAL",
+      "coverage": "URL Google tarafından bilinmiyor",
+      "googleCanonical": "",
+      "lastCrawlTime": ""
+    },
+    "/2026/12/aylin-sengun-tasc-sen-benim-gonlumde_3.html": {
+      "status": "no",
+      "verdict": "NEUTRAL",
+      "coverage": "URL Google tarafından bilinmiyor",
+      "googleCanonical": "",
+      "lastCrawlTime": ""
+    },
+    "/2026/12/bars-manco-zehra-karaoke.html": {
+      "status": "no",
+      "verdict": "NEUTRAL",
+      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "googleCanonical": "",
+      "lastCrawlTime": ""
+    },
+    "/2026/12/gunel-zeynalova-asksn-karaoke.html": {
+      "status": "no",
+      "verdict": "NEUTRAL",
+      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "googleCanonical": "",
+      "lastCrawlTime": ""
+    },
+    "/2026/12/majeste-ask-olalm-karaoke.html": {
+      "status": "no",
+      "verdict": "NEUTRAL",
+      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "googleCanonical": "",
+      "lastCrawlTime": ""
+    },
+    "/2026/12/ebru-yasar-siyam-zeyd-kafamn-ici-karaoke.html": {
+      "status": "no",
+      "verdict": "NEUTRAL",
+      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "googleCanonical": "",
+      "lastCrawlTime": ""
+    },
+    "/2026/12/ayna-anlatmalyms-meger-karaoke.html": {
+      "status": "no",
+      "verdict": "NEUTRAL",
+      "coverage": "URL Google tarafından bilinmiyor",
+      "googleCanonical": "",
+      "lastCrawlTime": ""
+    },
+    "/2026/12/bengu-kocaman-opuyorum-karaoke.html": {
+      "status": "no",
+      "verdict": "NEUTRAL",
+      "coverage": "URL Google tarafından bilinmiyor",
+      "googleCanonical": "",
+      "lastCrawlTime": ""
+    },
+    "/2026/12/soner-sarkabaday-donemem-ona-karaoke_8.html": {
+      "status": "no",
+      "verdict": "NEUTRAL",
+      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "googleCanonical": "",
+      "lastCrawlTime": ""
+    },
+    "/2026/12/hakan-peker-atesini-yolla-bana-karaoke.html": {
+      "status": "no",
+      "verdict": "NEUTRAL",
+      "coverage": "URL Google tarafından bilinmiyor",
+      "googleCanonical": "",
+      "lastCrawlTime": ""
+    },
+    "/2026/12/emre-altug-gidecek-yerim-mi-var-karaoke.html": {
+      "status": "no",
+      "verdict": "NEUTRAL",
+      "coverage": "URL Google tarafından bilinmiyor",
+      "googleCanonical": "",
+      "lastCrawlTime": ""
+    },
     "/2026/12/emre-altug-bir-de-bana-sor-karaoke.html": {
       "status": "no",
       "verdict": "NEUTRAL",
@@ -13,14 +90,14 @@
     "/2026/12/ctr-kzlar-ctr-kzlar-karaoke.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "URL Google tarafından bilinmiyor",
+      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
     "/2026/12/yldz-tilbe-hastaym-sana-karaoke_2.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "URL Google tarafından bilinmiyor",
+      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
@@ -41,28 +118,28 @@
     "/2026/12/celik-ayrlk-deme-bana-karaoke.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "URL Google tarafından bilinmiyor",
+      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
     "/2026/12/sebnem-ferah-vazgectim-dunyadan-karaoke.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "coverage": "URL Google tarafından bilinmiyor",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
     "/2026/12/onur-can-ozcan-yaramzda-kalsn-karaoke.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "URL Google tarafından bilinmiyor",
+      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
     "/2026/12/kahraman-deniz-boyle-sever-karaoke.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "URL Google tarafından bilinmiyor",
+      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
@@ -90,7 +167,7 @@
     "/2026/12/irmak-arc-gece-gibi-gonlun-karaoke_1.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "coverage": "URL Google tarafından bilinmiyor",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
@@ -104,7 +181,7 @@
     "/2026/12/kaan-bosnak-brakma-kendini-karaoke.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "coverage": "URL Google tarafından bilinmiyor",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
@@ -125,14 +202,14 @@
     "/2026/12/rafet-el-roman-direniyorum-aclarna-yine.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "coverage": "URL Google tarafından bilinmiyor",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
     "/2026/12/cagan-sengul-cok-yazk-karaoke.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "URL Google tarafından bilinmiyor",
+      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
@@ -153,7 +230,7 @@
     "/2026/12/derya-ulug-asil-gok-yansma-karaoke.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "URL Google tarafından bilinmiyor",
+      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
@@ -167,7 +244,7 @@
     "/2026/12/burcu-gunes-ervah-ezelden-karaoke_4.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "coverage": "URL Google tarafından bilinmiyor",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
@@ -181,14 +258,14 @@
     "/2026/12/melike-sahin-mert-demir-pusulam-ruzgar.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "coverage": "URL Google tarafından bilinmiyor",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
     "/2026/12/burak-bulut-kurtulus-kus-manolya-karaoke_8.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "coverage": "URL Google tarafından bilinmiyor",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
@@ -209,7 +286,7 @@
     "/2026/12/melike-sahin-diva-yorgun-karaoke.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "coverage": "URL Google tarafından bilinmiyor",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
@@ -251,14 +328,14 @@
     "/2026/12/sertab-erener-soz-bitti-karaoke.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "coverage": "URL Google tarafından bilinmiyor",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
     "/2026/12/hande-unsal-sen-yokken-karaoke_7.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "URL Google tarafından bilinmiyor",
+      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
@@ -272,14 +349,14 @@
     "/2026/12/izel-duser-o-karaoke.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "URL Google tarafından bilinmiyor",
+      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
     "/2026/12/muazzez-ersoy-bir-ruzgardr-gelir-gecer_2.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "coverage": "URL Google tarafından bilinmiyor",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
@@ -300,7 +377,7 @@
     "/2026/12/ece-seckin-lambalar-karaoke.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "coverage": "URL Google tarafından bilinmiyor",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
@@ -314,28 +391,28 @@
     "/2026/12/mert-demir-oluyorum-anla-karaoke.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "coverage": "URL Google tarafından bilinmiyor",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
     "/2026/12/melike-sahin-kutiman-ellerin-hani.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "coverage": "URL Google tarafından bilinmiyor",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
     "/2026/12/tan-tasc-yok-baska-hayalim-karaoke_7.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "URL Google tarafından bilinmiyor",
+      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
     "/2026/12/emre-aydn-son-defa-karaoke.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "URL Google tarafından bilinmiyor",
+      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
@@ -349,7 +426,7 @@
     "/2026/12/bengu-beker-sana-yldzlar-odedigimden.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "coverage": "URL Google tarafından bilinmiyor",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
@@ -363,14 +440,14 @@
     "/2026/12/demet-akaln-sefo-yerinde-dur-karaoke_5.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "coverage": "URL Google tarafından bilinmiyor",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
     "/2026/12/onur-can-ozcan-usul-usul-karaoke.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "coverage": "URL Google tarafından bilinmiyor",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
@@ -384,14 +461,14 @@
     "/2026/12/gokce-krgz-kalbime-gomerim-o-zaman.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "coverage": "URL Google tarafından bilinmiyor",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
     "/2026/12/ali-altay-gafil-gezme-saskn-karaoke_7.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "coverage": "URL Google tarafından bilinmiyor",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
@@ -412,35 +489,35 @@
     "/2026/12/zeynep-bastk-rza-tamer-benden-sonra_2.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "coverage": "URL Google tarafından bilinmiyor",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
     "/2026/12/simge-onumuz-yaz-karaoke.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "coverage": "URL Google tarafından bilinmiyor",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
     "/2026/12/ismail-yk-brakmadm-seni-karaoke_9.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "coverage": "URL Google tarafından bilinmiyor",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
     "/2026/12/huner-coskuner-dertleri-zevk-edindim_3.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "coverage": "URL Google tarafından bilinmiyor",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
     "/2026/12/isn-karaca-bir-garip-yolcuyum-karaoke_4.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "URL Google tarafından bilinmiyor",
+      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
@@ -461,14 +538,14 @@
     "/2026/12/ismail-yk-ozluyorum-ben-seni-karaoke_2.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "coverage": "URL Google tarafından bilinmiyor",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
     "/2026/12/semicenk-kader-sag-olsun-karaoke.html": {
       "status": "no",
       "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
+      "coverage": "URL Google tarafından bilinmiyor",
       "googleCanonical": "",
       "lastCrawlTime": ""
     },
@@ -480,83 +557,6 @@
       "lastCrawlTime": ""
     },
     "/2026/12/cem-ozkan-don-bana-karaoke.html": {
-      "status": "no",
-      "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
-      "googleCanonical": "",
-      "lastCrawlTime": ""
-    },
-    "/2026/12/murat-dalklc-neyleyim-istanbulu-karaoke.html": {
-      "status": "no",
-      "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
-      "googleCanonical": "",
-      "lastCrawlTime": ""
-    },
-    "/2026/12/ebru-yasar-sla-sahin-samet-kardesler_3.html": {
-      "status": "no",
-      "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
-      "googleCanonical": "",
-      "lastCrawlTime": ""
-    },
-    "/2026/12/tan-tasc-sokagndan-gecmezdim-karaoke_5.html": {
-      "status": "no",
-      "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
-      "googleCanonical": "",
-      "lastCrawlTime": ""
-    },
-    "/2026/12/derya-bedavac-ck-artk-aklmdan-karaoke_9.html": {
-      "status": "no",
-      "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
-      "googleCanonical": "",
-      "lastCrawlTime": ""
-    },
-    "/2026/12/pinhani-her-sey-sen-kokuyor-karaoke.html": {
-      "status": "no",
-      "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
-      "googleCanonical": "",
-      "lastCrawlTime": ""
-    },
-    "/2026/12/bengu-agla-kalbim-karaoke_1.html": {
-      "status": "no",
-      "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
-      "googleCanonical": "",
-      "lastCrawlTime": ""
-    },
-    "/2026/12/cakal-damlarsn-karaoke.html": {
-      "status": "no",
-      "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
-      "googleCanonical": "",
-      "lastCrawlTime": ""
-    },
-    "/2026/12/ati242-degismene-ragmen-karaoke.html": {
-      "status": "no",
-      "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
-      "googleCanonical": "",
-      "lastCrawlTime": ""
-    },
-    "/2026/12/mehmet-er-bir-vefasz-yare-dustum-karaoke_9.html": {
-      "status": "no",
-      "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
-      "googleCanonical": "",
-      "lastCrawlTime": ""
-    },
-    "/2026/12/deniz-gencay-saymadm-kac-yl-oldu-karaoke_9.html": {
-      "status": "no",
-      "verdict": "NEUTRAL",
-      "coverage": "Keşfedildi - şu anda dizine eklenmiş değil",
-      "googleCanonical": "",
-      "lastCrawlTime": ""
-    },
-    "/2026/12/songul-guner-daglara-m-yazdn-karaoke.html": {
       "status": "no",
       "verdict": "NEUTRAL",
       "coverage": "URL Google tarafından bilinmiyor",
